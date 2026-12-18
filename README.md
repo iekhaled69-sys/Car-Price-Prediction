@@ -36,3 +36,12 @@ streamlit run app.py
 ```
 
 Then open http://localhost:8501
+
+## Demo link:
+
+
+[https://drive.google.com/file/d/1XdzN53CI8eQHf4CaQvYClBu9rs-dZTnH/view?usp=drive_link](https://drive.google.com/file/d/1XdzN53CI8eQHf4CaQvYClBu9rs-dZTnH/view?usp=drive_link)
+
+## Streamlit cloud link:
+
+[https://car-price-prediction-islam-khaled.streamlit.app/](https://car-price-prediction-islam-khaled.streamlit.app/)
